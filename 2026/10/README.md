@@ -1,0 +1,98 @@
+# AI Industry Timeline — October 2026 (2026-10)
+
+[← Back to 2026 Annual Index](../README.md)
+
+## Monthly Overview
+
+October 2026 marked a multi-front inflection point for the global AI industry across capital markets, model releases, foundational security, and regulatory enforcement. Upstream hardware and memory suppliers posted historic results: Samsung Electronics reached KRW 107.4T in quarterly operating profit (+783% YoY), SK hynix achieved a 79.7% operating margin with HBM sold out through 2029, GE Vernova raised its gas power equipment backlog to 122 GW, and TSMC grew net income by 68.7% YoY. By contrast, cloud hyperscalers saw free cash flow turn negative under surging capital expenditures: Alphabet posted -$9.1B in FCF as Search fell below half of total revenue for the first time (49.7%), Meta recorded -$2.12B in FCF alongside record 5-year CDS spreads, and Amazon posted -$42.4B in TTM FCF while issuing $48.1B in debt and committing to sell Trainium externally by late 2027. Microsoft remained the sole hyperscaler with positive FCF ($18.63B), disclosing Azure revenue in absolute terms for the first time ($33.2B, +48% YoY) while offering voluntary buyouts to roughly 60,000 employees (~25% of its workforce). In private markets, Anthropic PBC filed a public SEC S-1 on October 26 (disclosing ~$16.3B in H1 revenue and an $80.7B non-cash net loss), whereas OpenAI reset annualized revenue disclosures to ~$50B and reportedly raised less than half of a $30B round. Product releases clustered tightly, led by Mistral Large 4 (1T/52B), Muse Spark Open (816B/42B), Reflection Beam (501B/23B), DeepSeek-V4.1-Flash-1017, MiniMax-M3.1-Flash, Kimi K3.1 Pro, DeepInfer (top AI story of the month on Hacker News at 2,355 points), Unlimited-OCR-2, Gemini 4 Argon and Carbon, Claude Haiku 5.5, Claude Duet, GPT-6.1 Terra, Microsoft Maia 200/300, and Intel Crescent Island. Milestones and policy actions moved into formal execution: Anthropic resolved the 25-year mystery of NIST ECDSA curve seeds and donated Agent Skills to the Linux Foundation's AAIF; OpenAI's Patch the Planet coordinated disclosure of two critical PHP RCE vulnerabilities; arXiv:2610.08144 demonstrated SCI = infinity semantic mismatch in AI autoformalization; LiteLLM 1.107.0 and Cursor Marketplace's Claude Code extension suffered supply-chain compromises; the EU AI Office issued its first AI Act RFIs; the US paused PERM processing for Microsoft and major IT firms; New Mexico fined Meta $25B; the FCC cleared Amazon Leo's $11.5B Globalstar acquisition; and the GSA expanded its Anthropic OneGov agreement with a 40% discount.
+
+## Event Breakdown
+
+| Category | Code | Count |
+| :--- | :---: | ---: |
+| Corporate & Capital | `C` | 17 |
+| Products & Models | `P` | 26 |
+| Notable Voices & Quotes | `Q` | 11 |
+| Milestones & Incidents | `M` | 10 |
+| Policy & Geopolitics | `G` | 11 |
+| **Total** | — | **75** |
+
+## Complete Event Index
+
+| Event ID | Date | Category | Entity | Event |
+| :--- | :--- | :---: | :--- | :--- |
+| `2026-10-P01` | `2026-10-01` | `P` | Cloudflare (Workers AI) | [Cloudflare Releases Open Decision Models Clef and Clef-flash with RL Fine-Tuning Platform](./2026-10-01-Cloudflare-Clef-Open-Decision-Models.md) |
+| `2026-10-Q01` | `2026-10-01` | `Q` | Matthew Green (Professor of Cryptography, Johns Hopkins University) | [Matthew Green on Agent-Borne Worms and Public-Key Cryptography Confidence](./2026-10-01-Matthew-Green-Agent-Worms-Cryptography-Risks.md) |
+| `2026-10-C01` | `2026-10-05` | `C` | Etched | [Etched Reportedly Fields Early Funding Offers at $40B-$50B Valuation](./2026-10-05-Etched-Funding-Offers-40B-50B-Valuation.md) |
+| `2026-10-G01` | `2026-10-05` | `G` | OpenAI / European Union | [OpenAI Begins Rolling Out Invisible Text Watermark 'textGrain' in the European Union](./2026-10-05-OpenAI-EU-TextGrain-Watermarking-EU-Rollout.md) |
+| `2026-10-G02` | `2026-10-05` | `G` | Florida Law Enforcement, Philadelphia Police, Wikimedia Foundation | [US Incidents: Anthropic Reports Diary Threats to Police, False Murder Tip, and OpenAI Rogue Agent on Wikimedia](./2026-10-05-US-Law-Enforcement-Anthropic-Reports-Wikimedia-Rogue-Agent.md) |
+| `2026-10-M01` | `2026-10-05` | `M` | Nobel Foundation | [2026 Nobel Prizes Announced: Zero Awards Granted for AI Research](./2026-10-05-Nobel-Foundation-2026-Prizes-Zero-AI-Awards.md) |
+| `2026-10-M02` | `2026-10-05` | `M` | Vals AI, Terence Tao, Goodfire, Mercor | [Scientific Discovery and Evaluation Milestones: Math 2.0, Goodfire, and Mercor Labor Index](./2026-10-05-Global-AI-Research-Math-20-Goodfire-Mercor-Index.md) |
+| `2026-10-P02` | `2026-10-05` | `P` | Reflection AI | [Reflection AI Releases Open-Weight 501B/23B Sparse MoE Model Beam Under Apache-2.0](./2026-10-05-Reflection-AI-Beam-501B-Apache-Open-Weights.md) |
+| `2026-10-Q02` | `2026-10-05` | `Q` | Felix Rieseberg (Engineering Lead, Claude Cowork, Anthropic) | [Felix Rieseberg Explains Claude Cowork Shift from Local VMs to Cloud Per-Session Sandboxes](./2026-10-05-Felix-Rieseberg-Claude-Cowork-Cloud-Sandboxes.md) |
+| `2026-10-M03` | `2026-10-06` | `M` | Alexander Bastounis, Fabian Circelli, Anders C. Hansen | [arXiv:2610.08144 Argues AI Autoformalization Faces SCI = Infinity Semantic Mismatch in Navier-Stokes Proof](./2026-10-06-Bastounis-Circelli-Hansen-Navier-Stokes-Autoformalization-Mismatch.md) |
+| `2026-10-M04` | `2026-10-06` | `M` | OpenAI | [OpenAI Launches openai/math, Grants $5M to Simons Foundation, and Releases Three Unrefereed Scientific Preprints](./2026-10-06-OpenAI-Math-Repo-Three-Preprints.md) |
+| `2026-10-P03` | `2026-10-06` | `P` | OpenAI | [OpenAI Opens Decisions API (gpt-6-luna) and Rolls Out GPT-6 with Intelligent UI](./2026-10-06-OpenAI-Decisions-API-GPT6-Intelligent-UI.md) |
+| `2026-10-P04` | `2026-10-06` | `P` | Mistral AI | [Mistral AI Previews and Open-Weights 1T/52B Multimodal Model Mistral Large 4 ('Le Chonk')](./2026-10-06-Mistral-AI-Mistral-Large-4-Open-Weights.md) |
+| `2026-10-G03` | `2026-10-07` | `G` | European Union / United States / China | [EU, US, and China Diverge on AI Governance; No New October 2026 China National AI Regulation Issued](./2026-10-07-EU-US-China-Three-AI-Regulatory-Tracks.md) |
+| `2026-10-P05` | `2026-10-07` | `P` | Anthropic | [Anthropic Launches Claude Haiku 5.5 Priced at $0.10/$0.50 per 1M Tokens (<100k Context)](./2026-10-07-Anthropic-Claude-Haiku-5-5-Release.md) |
+| `2026-10-C02` | `2026-10-08` | `C` | OpenAI | [OpenAI Revenue Disclosure Resets to ~$50B, Triggering Chip Selloff Amid Funding Shortfall and Safety Turmoil](./2026-10-08-OpenAI-Revenue-Reset-50B-Round-Turmoil.md) |
+| `2026-10-G04` | `2026-10-08` | `G` | US White House / Department of Labor (DOL) | [White House and US DOL Suspend PERM Green Card Sponsorship for Microsoft, Adobe, and Major IT Firms](./2026-10-08-US-DOL-PERM-Suspension-Microsoft-IT-Firms.md) |
+| `2026-10-M05` | `2026-10-08` | `M` | Anthropic | [Anthropic Launches Long-Term Security Initiative 'Cyber Mission' Including CIDP](./2026-10-08-Anthropic-Cyber-Mission-CIDP-Launch.md) |
+| `2026-10-C03` | `2026-10-09` | `C` | Typesafe AI (with a16z, Sequoia, DCVC) | [Typesafe AI Announces $870M Series A at $7.5B Post-Money Valuation](./2026-10-09-Typesafe-AI-Series-A-870M-Funding.md) |
+| `2026-10-P06` | `2026-10-09` | `P` | Alibaba Qwen | [Alibaba Qwen Open-Sources Accelerated Image Model Qwen-Image-2.1-Turbo](./2026-10-09-Alibaba-Qwen-Qwen-Image-2-1-Turbo.md) |
+| `2026-10-C04` | `2026-10-10` | `C` | NVIDIA / Reflection AI | [Financial Times Reports NVIDIA in Talks to Acquire Reflection AI](./2026-10-10-NVIDIA-Reflection-AI-Acquisition-Talks.md) |
+| `2026-10-Q03` | `2026-10-10` | `Q` | Satya Nadella (Chairman and CEO, Microsoft) | [Satya Nadella: 'Separate the Supply of Intelligence from the Authority Over It'](./2026-10-10-Satya-Nadella-Models-As-Insider-Risks.md) |
+| `2026-10-P07` | `2026-10-12` | `P` | Microsoft Corp. | [Microsoft Moves Azure Maia 200 Into Production and Previews HBM4-Based Maia 300](./2026-10-12-Microsoft-Azure-Maia-200-Production-300.md) |
+| `2026-10-P08` | `2026-10-12` | `P` | Intel Corporation | [Intel Unveils Air-Cooled Inference Card GPU D-Series (Crescent Island) at OCP Summit](./2026-10-12-Intel-GPU-D-Series-Crescent-Island.md) |
+| `2026-10-P09` | `2026-10-12` | `P` | Meta Platforms, Inc. | [Meta Releases Closed Multimodal Agent Models Muse Wonder and Muse Wonder Full](./2026-10-12-Meta-Muse-Wonder-Models-Release.md) |
+| `2026-10-P10` | `2026-10-12` | `P` | Zhipu AI (Z.ai) | [Zhipu AI (Z.ai) Releases Legal Domain Model GLM-Legal](./2026-10-12-Zhipu-AI-GLM-Legal-Model-Launch.md) |
+| `2026-10-P11` | `2026-10-13` | `P` | Google / DeepMind | [Google Makes Frontier Model Gemini 4 Argon Generally Available at $2/$10 per 1M Tokens](./2026-10-13-Google-DeepMind-Gemini-4-Argon-GA.md) |
+| `2026-10-G05` | `2026-10-14` | `G` | European Commission / EU AI Office | [EU AI Office Issues First Formal RFIs Under AI Act Enforcement Powers](./2026-10-14-EU-AI-Office-First-AI-Act-RFI-Enforcement.md) |
+| `2026-10-P12` | `2026-10-14` | `P` | StepFun | [StepFun Releases Step-5-Preview-NVFP4 (600B/27B, 1M Context) on Hugging Face](./2026-10-14-StepFun-Step-5-Preview-NVFP4-Weights.md) |
+| `2026-10-C05` | `2026-10-15` | `C` | TSMC (Taiwan Semiconductor Manufacturing Company, NYSE: TSM) | [TSMC Q3 2026 Earnings: $46.72B Revenue, Net Income Up 68.7% YoY, HPC Reaches 68%](./2026-10-15-TSMC-Q3-2026-Earnings-46B-Revenue.md) |
+| `2026-10-G06` | `2026-10-15` | `G` | Meta Platforms, Inc. / Brazilian Superior Electoral Court (TSE) | [Meta Faces Dual Regulatory Scrutiny Over News-Scraping Commercial Terms and Brazil Election Court Orders](./2026-10-15-Meta-News-Scraping-Brazil-Election-Disputes.md) |
+| `2026-10-P13` | `2026-10-15` | `P` | Meta Platforms, Inc. | [Meta Releases Open-Weight 816B/42B MoE Model Muse Spark Open](./2026-10-15-Meta-Muse-Spark-Open-816B-Weights.md) |
+| `2026-10-Q04` | `2026-10-15` | `Q` | Addy Osmani, Morgan Westlee Lunt & Qing Wang (Claude Code Team, Anthropic) | [Anthropic Claude Code Team Reports Monorepo Changes Jumped from ~2,500 to 30,000+ per Day](./2026-10-15-Anthropic-Claude-Code-Agent-Code-Review-Scale.md) |
+| `2026-10-M06` | `2026-10-16` | `M` | Anthropic Frontier Red Team | [Anthropic Resolves 25-Year Mystery of NIST ECDSA Curve Seeds: lrand48 with Unix Timestamps, Not Hashes](./2026-10-16-Anthropic-NIST-ECDSA-Curve-Seeds-Solved.md) |
+| `2026-10-Q05` | `2026-10-16` | `Q` | Anthropic Frontier Red Team (John Wood, Henry de Valence, Nicholas Carlini, and 7 co-authors; 10 authors total) | [Anthropic Frontier Red Team on Discovering NIST ECDSA Curve Seeds: 'It's Just Timestamps'](./2026-10-16-Anthropic-Red-Team-ECDSA-Curve-Seeds-Quote.md) |
+| `2026-10-P14` | `2026-10-17` | `P` | DeepSeek | [DeepSeek Releases MIT-Licensed DeepSeek-V4.1-Flash-1017 and Launches Search & Fetch API](./2026-10-17-DeepSeek-V41-Flash-1017-Search-API.md) |
+| `2026-10-P15` | `2026-10-17` | `P` | MiniMax | [MiniMax Open-Sources Multimodal MoE MiniMax-M3.1-Flash (428B/23B) Integrating DSpark](./2026-10-17-MiniMax-M31-Flash-428B-Open-Weights.md) |
+| `2026-10-G07` | `2026-10-18` | `G` | Anthropic / US Congress / US Department of Commerce | [Draft Anthropic-Backed Federal AI Safety Bill Sets >=50 Deaths or >=$1B Damages Trigger](./2026-10-18-Anthropic-Proposed-Federal-Safety-Bill.md) |
+| `2026-10-M07` | `2026-10-18` | `M` | Academic Research Teams (arXiv) | [Dual Recursive Self-Improvement Papers Posted: CoEvo-RSI and Skill^infinity](./2026-10-18-AI-Research-CoEvo-RSI-Skill-Infinity-Papers.md) |
+| `2026-10-C06` | `2026-10-19` | `C` | Elon Musk / SpaceX (SPCX) | [Elon Musk Pledges on X to Match Personal SpaceX Shares for US Children's Trump Accounts](./2026-10-19-Elon-Musk-SpaceX-Stock-Trump-Accounts-Pledge.md) |
+| `2026-10-G08` | `2026-10-19` | `G` | US Department of Homeland Security (DHS) / DeepSeek | [US DHS Reportedly Orders Federal Civilian Agencies to Ban DeepSeek on IT Systems](./2026-10-19-US-DHS-Federal-Civilian-DeepSeek-Ban.md) |
+| `2026-10-P16` | `2026-10-19` | `P` | Mistral AI | [Mistral AI Releases Time-Series Foundation Model Timestral](./2026-10-19-Mistral-AI-Timestral-Time-Series-Model.md) |
+| `2026-10-C07` | `2026-10-20` | `C` | Anthropic PBC | [Anthropic PBC Files Public SEC S-1 Disclosing ~$16.3B H1 Revenue, $80.7B Net Loss, and ~$750B Compute Commitments](./2026-10-20-Anthropic-Public-SEC-S1-Filing.md) |
+| `2026-10-P17` | `2026-10-20` | `P` | DeepSeek | [DeepSeek Open-Sources Production Inference Engine DeepInfer (Top October HN AI Post at 2,355 Points)](./2026-10-20-DeepSeek-DeepInfer-Open-Inference-Engine.md) |
+| `2026-10-P18` | `2026-10-20` | `P` | Anthropic | [Anthropic Opens Proactive Agent Claude Duet Preview; Clarifies Claude Desktop v3.1623.0 Changelog](./2026-10-20-Anthropic-Claude-Duet-Preview-Desktop-Clarification.md) |
+| `2026-10-C08` | `2026-10-21` | `C` | Meta Platforms, Inc. (META) | [Meta Q3 2026 Earnings: $34.91B CapEx Pushes FCF to -$2.12B; New Non-Voting Class C Shares Announced](./2026-10-21-Meta-Q3-2026-Earnings-Negative-FCF.md) |
+| `2026-10-C09` | `2026-10-21` | `C` | OpenAI / Google Cloud | [OpenAI Brings Models to Google Cloud, Ending Azure Exclusivity Era](./2026-10-21-OpenAI-Models-Launch-Google-Cloud.md) |
+| `2026-10-G09` | `2026-10-21` | `G` | New Mexico Court / New Mexico Department of Justice (NMDOJ) / Meta | [New Mexico Court Orders Record $25B Civil Penalty Against Meta in Cambridge Analytica Case](./2026-10-21-New-Mexico-DOJ-Meta-25B-Cambridge-Analytica-Penalty.md) |
+| `2026-10-M08` | `2026-10-21` | `M` | OpenAI, Calif, Wiz, PHP Foundation, Cloudflare | [OpenAI 'Patch the Planet' Coordinates Disclosure of Two Critical PHP RCE CVEs](./2026-10-21-OpenAI-PHP-Patch-Planet-PHP-RCE-CVEs.md) |
+| `2026-10-M09` | `2026-10-21` | `M` | LiteLLM (PyPI) / Cursor Marketplace (Claude Code VS Code Extension) | [Two Major AI Toolchain Supply-Chain Compromises: LiteLLM 1.107.0 and Cursor's Claude Code Extension](./2026-10-21-Software-Supply-Chain-LiteLLM-Cursor-Claude-Code-Attacks.md) |
+| `2026-10-M10` | `2026-10-22` | `M` | Anthropic / Linux Foundation Agentic AI Foundation (AAIF) | [Anthropic Donates Agent Skills Open Standard to the Linux Foundation's AAIF](./2026-10-22-Anthropic-Agent-Skills-Donated-AAIF.md) |
+| `2026-10-Q06` | `2026-10-22` | `Q` | Armin Ronacher (Creator of Flask and Jinja2) | [Armin Ronacher on AI Vulnerability Discovery: 'The Universe Is Punishing Us for Our Sins'](./2026-10-22-Armin-Ronacher-Legacy-Software-Security-Reckoning.md) |
+| `2026-10-P19` | `2026-10-23` | `P` | Moonshot AI | [Moonshot AI Launches Kimi K3.1 Pro and Highspeed, Pledging Open Weights by November 4](./2026-10-23-Moonshot-AI-Kimi-K31-Pro-Highspeed-Launch.md) |
+| `2026-10-P20` | `2026-10-23` | `P` | Block | [Block Releases Speech-Only Conversational Model Dessa](./2026-10-23-Block-Dessa-Speech-Only-Model.md) |
+| `2026-10-Q07` | `2026-10-23` | `Q` | Moonshot AI Technical Team | [Moonshot AI Technical Team Explains Cyber-Attack Data Removal in Open-Weight Kimi K3.1 Pro](./2026-10-23-Moonshot-AI-Kimi-Open-Weights-Cyber-Removal.md) |
+| `2026-10-P21` | `2026-10-25` | `P` | Beijing Academy of Artificial Intelligence (BAAI) | [BAAI Open-Sources Whole-Body Musculoskeletal Simulation Platform MS-Human-700](./2026-10-25-BAAI-MS-Human-700-Simulation-Platform.md) |
+| `2026-10-C10` | `2026-10-26` | `C` | Microsoft Corp. | [Microsoft Offers Voluntary Buyouts to Approximately 60,000 Employees (~25% of Workforce)](./2026-10-26-Microsoft-Voluntary-Buyouts-60000-Employees.md) |
+| `2026-10-P22` | `2026-10-26` | `P` | OpenAI | [OpenAI Releases GPT-6.1 Terra for Vision and Computer Use with 50% API Price Cut](./2026-10-26-OpenAI-GPT-61-Terra-Price-Cut.md) |
+| `2026-10-P23` | `2026-10-26` | `P` | Baidu | [Baidu Open-Sources Unlimited-OCR-2 Document Understanding Model (854k Downloads)](./2026-10-26-Baidu-Unlimited-OCR-2-Open-Weights.md) |
+| `2026-10-C11` | `2026-10-27` | `C` | Amazon | [Amazon Reportedly Scales Back In-House Nova Foundation Model Division](./2026-10-27-Amazon-Nova-AI-Division-Scaled-Back.md) |
+| `2026-10-G10` | `2026-10-27` | `G` | US General Services Administration (GSA) / Anthropic | [US GSA Expands Anthropic OneGov Deal with 40% Discount Across Claude Lineup Despite Pentagon Dispute](./2026-10-27-US-GSA-Anthropic-OneGov-40-Percent-Discount.md) |
+| `2026-10-G11` | `2026-10-27` | `G` | US Federal Communications Commission (FCC) / Amazon / Globalstar | [US FCC Approves Amazon Leo's $11.5B Acquisition of Satellite Operator Globalstar](./2026-10-27-US-FCC-Amazon-Leo-Globalstar-11B-Deal.md) |
+| `2026-10-P26` | `2026-10-27` | `P` | Violoop, NVIDIA, Framework, Manus / Sintra / Lindy / Artisan / 11x, and open-source Agent projects | [End-of-October AI Agent Hardware, Digital Worker SaaS, and Open-Source Desktop Ecosystem Overview](./2026-10-27-AI-Agent-Ecosystem-Hardware-Digital-Workers-Snapshot.md) |
+| `2026-10-Q08` | `2026-10-27` | `Q` | Terk Terkowitz (VP & Distinguished Engineer, Worldwide Retail, Amazon) | [Amazon Engineering Leadership Warns Against 'Tokenmaxxing' and LOC Targets in AI Memo](./2026-10-27-Terk-Terkowitz-Amazon-Renaissance-Developer-Memo.md) |
+| `2026-10-C12` | `2026-10-28` | `C` | SK hynix | [SK hynix Q3 2026: Revenue Tops KRW 100T, Record 79.7% Operating Margin, HBM Sold Out Through 2029](./2026-10-28-SK-hynix-Q3-2026-HBM-Sold-Out.md) |
+| `2026-10-C13` | `2026-10-28` | `C` | Samsung Electronics | [Samsung Electronics Q3 2026 Operating Profit Hits KRW 107.4T (+783% YoY), First Company to Pass KRW 100T in a Quarter](./2026-10-28-Samsung-Electronics-Q3-2026-Record-Operating-Profit.md) |
+| `2026-10-C14` | `2026-10-28` | `C` | GE Vernova Inc. (GEV) | [GE Vernova Q3 2026: Gas Power Backlog Climbs to 122 GW, Total Backlog Reaches $197B, Buyback Doubled](./2026-10-28-GE-Vernova-Q3-2026-122GW-Gas-Backlog.md) |
+| `2026-10-C15` | `2026-10-28` | `C` | Microsoft Corp. (MSFT) | [Microsoft FY27 Q1: Azure Discloses $33.2B Absolute Revenue (+48% YoY); Sole Hyperscaler with Positive FCF ($18.63B)](./2026-10-28-Microsoft-FY27-Q1-Azure-33B-Revenue.md) |
+| `2026-10-C16` | `2026-10-28` | `C` | Alphabet Inc. (GOOGL) | [Alphabet Q3 2026: Google Cloud Surges 103% to $30.7B, Search Falls Below Half of Revenue (49.7%), FCF Turns -$9.1B](./2026-10-28-Alphabet-Q3-2026-Cloud-Surges-103Pct.md) |
+| `2026-10-P24` | `2026-10-28` | `P` | Google / DeepMind (Koray Kavukcuoglu) | [Google Unveils Gemini 4 Carbon, Ranking #1 on Artificial Analysis Index v5.0](./2026-10-28-Google-DeepMind-Gemini-4-Carbon-Release.md) |
+| `2026-10-Q09` | `2026-10-28` | `Q` | Kwak Noh-jung (CEO) & Kim Ki-tae (Head of HBM Sales & Marketing), SK hynix | [SK hynix Executives: Customers Request Over Twice Available Supply Amid Record Returns](./2026-10-28-SK-hynix-Executives-HBM-Demand-Shareholder-Returns.md) |
+| `2026-10-Q10` | `2026-10-28` | `Q` | Scott Strazik (CEO, GE Vernova) | [GE Vernova CEO Projects >$200B Backlog and >=130 GW Gas Equipment Under Contract](./2026-10-28-Scott-Strazik-GE-Vernova-Backlog-Outlook.md) |
+| `2026-10-C17` | `2026-10-29` | `C` | Amazon.com, Inc. / AWS (AMZN) | [Amazon Q3 2026: AWS Up 39.3% with $578B RPO, TTM FCF -$42.4B, External Trainium Sales Slated for Late 2027](./2026-10-29-Amazon-AWS-Q3-2026-Trainium-External-Sales.md) |
+| `2026-10-P25` | `2026-10-29` | `P` | ByteDance Seed | [ByteDance Seed Open-Sources End-to-End Latent Generation Model GenFirst](./2026-10-29-ByteDance-Seed-GenFirst-Latent-Generation-Model.md) |
+| `2026-10-Q11` | `2026-10-29` | `Q` | Andy Jassy (CEO, Amazon) | [Andy Jassy: Graviton & Trainium Commitments Up >20x YoY; External Trainium Sales Late 2027](./2026-10-29-Andy-Jassy-Custom-Chips-External-Trainium.md) |

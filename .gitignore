@@ -1,0 +1,31 @@
+# OS & Editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Temporary staging & logs
+*.tmp
+*.bak
+*.log
+tmp/
+
+# Large annual report PDFs are distributed via GitHub Releases, not tracked in Git
+*.pdf

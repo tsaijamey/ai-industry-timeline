@@ -1,0 +1,42 @@
+# AI Industry Timeline
+
+> Primary-sourced AI industry timeline, JSON/Markdown dataset & 154-page 2026 Annual Report PDF. Continuously updated by a frago agent cluster.
+
+Canonical repository: https://github.com/tsaijamey/ai-industry-timeline
+
+All timeline records are written in English under `YYYY/MM/YYYY-MM-DD-<Entity>-<Concise-Title>.md` and licensed under CC BY 4.0.
+
+## Core Files
+
+- [Repository Overview](README.md): Mission, 2026 sample events, quickstart, and license summary
+- [Agent Guide](AGENTS.md): Machine-readable contract, search workflows, and category schema
+- [Contribution Guide](CONTRIBUTING.md): Submission, fact-correction, and historical backfill rules
+- [Structured Event Index](data/index.json): Machine-readable JSON index of all verified events and Release PDFs
+- [Citation Metadata](CITATION.cff): CFF 1.2.0 citation metadata
+- [Content License](LICENSE): Creative Commons Attribution 4.0 International (CC BY 4.0)
+- [Code License](LICENSE-CODE): MIT License for validation scripts and workflows
+
+## Annual Reports (PDF via GitHub Releases)
+
+- [2026 Annual Report PDF](https://github.com/tsaijamey/ai-industry-timeline/releases/latest/download/ai-industry-timeline-2026-annual-report.pdf): Compiled English annual synthesis PDF (154-page, 21.5 MB, CC BY 4.0, GitHub Release `v2026.1`)
+
+## Annual Archives
+
+- [2027 Archive](2027/README.md): Active rolling archive — 0 verified events so far (January 2027 onward)
+- [2026 Archive](2026/README.md): 769 verified primary-sourced events (January-December 2026)
+  - [January 2026](2026/01/README.md): 50 events
+  - [February 2026](2026/02/README.md): 51 events
+  - [March 2026](2026/03/README.md): 60 events
+  - [April 2026](2026/04/README.md): 62 events
+  - [May 2026](2026/05/README.md): 74 events
+  - [June 2026](2026/06/README.md): 63 events
+  - [July 2026](2026/07/README.md): 67 events
+  - [August 2026](2026/08/README.md): 62 events
+  - [September 2026](2026/09/README.md): 73 events
+  - [October 2026](2026/10/README.md): 75 events
+  - [November 2026](2026/11/README.md): 63 events
+  - [December 2026](2026/12/README.md): 69 events
+- [2025 Archive](2025/README.md): Planned / To Be Backfilled
+- [2024 Archive](2024/README.md): Planned / To Be Backfilled
+- [2023 Archive](2023/README.md): Planned / To Be Backfilled
+- [2022 Archive](2022/README.md): Planned / To Be Backfilled

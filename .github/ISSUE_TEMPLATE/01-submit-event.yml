@@ -1,0 +1,70 @@
+name: Submit a Primary-Sourced Event
+description: Propose a new dated AI industry event backed by primary public sources.
+title: "[Event] YYYY-MM-DD: <Entity> — <Short Title>"
+labels: ["event-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please submit only **English**, **primary-sourced** events. Unverified rumors and secondary commentary cannot be accepted as sole evidence.
+  - type: input
+    id: event_date
+    attributes:
+      label: Event Date (ISO 8601)
+      description: Use YYYY-MM-DD format matching the year and month directory.
+      placeholder: "2026-01-07"
+    validations:
+      required: true
+  - type: input
+    id: entity
+    attributes:
+      label: Primary Entity
+      description: Company, institution, or individual in ASCII Title-Case with hyphens if needed.
+      placeholder: "Tailwind-Labs"
+    validations:
+      required: true
+  - type: input
+    id: short_title
+    attributes:
+      label: Concise Title (At Most 5 Nouns)
+      description: English title slug using at most 5 core nouns/content words, hyphen-separated.
+      placeholder: "AI-Impact-75Pct-Layoffs"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category Code
+      options:
+        - "C — Corporate & Capital"
+        - "P — Product & Model"
+        - "Q — Primary Quotes"
+        - "M — Milestones & Technical Shifts"
+        - "G — Geopolitics & Policy"
+    validations:
+      required: true
+  - type: textarea
+    id: facts
+    attributes:
+      label: Verified Facts & Metrics
+      description: Objective summary of what happened, exact dates, and primary-verified figures in English.
+      placeholder: "Summarize key facts and verified numbers concisely..."
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Primary Public Sources
+      description: Direct https:// URLs to official filings, press releases, earnings transcripts, or peer-reviewed/preprint papers.
+      placeholder: "- Official announcement: https://..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: Written entirely in English with a title of at most 5 nouns.
+          required: true
+        - label: Backed by at least one primary public URL.
+          required: true

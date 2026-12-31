@@ -1,0 +1,16 @@
+# Amazon Posts Q4 2025 Results as AWS Grows 24% to $35.6 Billion and Guides ~$200 Billion 2026 CapEx
+
+- **Event ID**: `2026-02-C05`
+- **Date**: `2026-02-05`
+- **Category**: `Corporate & Capital (C)`
+- **Entity**: Amazon.com, Inc. (NASDAQ: AMZN; CEO Andy Jassy), AWS, Anthropic
+- **Region / Scope**: United States
+- **Verification Level**: Primary official investor-relations earnings release
+
+## Core Facts & Metrics
+
+Amazon reported Q4 and full-year 2025 results for the period ended December 31, 2025. For Q4 2025, net sales reached $213.4 billion (+14% YoY, +12% ex-FX), comprising North America at $127.1 billion (+10%), International at $50.7 billion (+17%, +11% ex-FX), and AWS at $35.6 billion (+24% YoY, its fastest growth in 13 quarters). Operating income was $25.0 billion (after three special charges: $1.1 billion for Italian store tax disputes and litigation settlements, $730 million in estimated severance, and $610 million in physical-store asset impairments; $27.4 billion excluding those items), with AWS operating income at $12.5 billion (versus $10.6 billion a year earlier) and net income at $21.2 billion ($1.95 diluted EPS). For full-year 2025, net sales totaled $716.9 billion (+12%), AWS revenue hit $128.7 billion (+20%, operating income $45.6 billion), total operating income reached $80.0 billion, and net income totaled $77.7 billion ($7.17 EPS). Operating cash flow rose 20% to $139.5 billion, but trailing 12-month free cash flow fell sharply to $11.2 billion (from $38.2 billion a year earlier), driven by a $50.7 billion YoY increase in net purchases of property and equipment, primarily for AI infrastructure. CEO Andy Jassy guided approximately $200 billion in company-wide CapEx for 2026 across AI, custom silicon, robotics, and low-Earth-orbit satellites, alongside Q1 2026 revenue guidance of $173.5–$178.5 billion and operating income of $16.5–$21.5 billion (reflecting roughly $1 billion in incremental YoY Amazon Leo costs). The release also summarized AI developments since the prior quarter (not all newly launched in February): new AWS agreements with OpenAI, Visa, the NBA, BlackRock, Perplexity, and the U.S. Air Force; combined Trainium and Graviton annual run-rate revenue exceeding $10 billion with triple-digit YoY growth; Trainium2 fully subscribed with 1.4 million chips deployed, powering most Bedrock inference (over 100,000 enterprises) and Project Rainier (over 500,000 Trainium2 chips, supporting Anthropic's Claude training); Trainium3 entering production workloads (nearly full capacity expected committed by mid-year); Trainium4 slated for 2027 (6x FP4 compute, 4x memory bandwidth, 2x HBM); 20+ fully managed models added to Bedrock (including Qwen, MiniMax AI, Moonshot AI, Anthropic, Google, OpenAI, and Mistral); plus Nova 2 / Forge / Act, AgentCore (Policy, Evaluations, Memory), Kiro / AWS Security Agent / DevOps Agent, Connect ($1 billion ARR), shopping Agent Rufus (over 300 million users, driving nearly $12 billion in incremental annualized sales in 2025), Alexa+ ($19.99/month, free with Prime), and Leo Ultra satellite terminals.
+
+## Primary Public Sources
+
+- [Amazon Investor Relations — Fourth Quarter 2025 Results (2026-02-05)](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Fourth-Quarter-Results/)

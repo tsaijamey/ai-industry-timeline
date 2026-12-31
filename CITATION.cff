@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "AI Industry Timeline: Primary-Sourced Event Archive, Structured Dataset & Annual Reports"
+message: "If you reference this timeline, individual event records, structured JSON index, or compiled annual reports, please cite this repository using the metadata below."
+type: dataset
+authors:
+  - family-names: "Tsai"
+    given-names: "Jamey"
+    alias: "tsaijamey"
+repository-code: "https://github.com/tsaijamey/ai-industry-timeline"
+url: "https://github.com/tsaijamey/ai-industry-timeline"
+# Zenodo DOI activation note:
+# Connect https://github.com/tsaijamey/ai-industry-timeline to Zenodo upon public release
+# so every GitHub Release (starting with v2026.1) automatically mints a permanent DOI.
+# Once minted, uncomment and set the Zenodo concept/version DOI below:
+# doi: "10.5281/zenodo.PENDING"
+abstract: "An open-source, primary-sourced, continuously updated English AI industry timeline and machine-readable JSON/Markdown dataset (launching with 769 verified 2026 events, a 154-page 2026 Annual Report PDF via GitHub Releases, a live 2027 rolling archive, and planned 2022-2025 historical backfill). All content is autonomously produced and maintained by a cluster of frago digital employees executing against specified task objectives."
+keywords:
+  - "ai"
+  - "artificial-intelligence"
+  - "llm"
+  - "large-language-models"
+  - "generative-ai"
+  - "ai-agents"
+  - "ai-research"
+  - "ai-history"
+  - "ai-policy"
+  - "timeline"
+  - "dataset"
+  - "open-data"
+  - "knowledge-base"
+  - "rag"
+  - "llms-txt"
+  - "primary-sources"
+license: CC-BY-4.0
+version: "2026.1"
+date-released: "2026-12-31"

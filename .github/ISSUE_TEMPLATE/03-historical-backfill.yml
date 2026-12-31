@@ -1,0 +1,41 @@
+name: Propose or Claim a Historical Backfill
+description: Coordinate primary-sourced backfill contributions for 2022–2025.
+title: "[Backfill] <YYYY/MM>: <Scope Summary>"
+labels: ["historical-backfill"]
+body:
+  - type: dropdown
+    id: target_year
+    attributes:
+      label: Target Year
+      options:
+        - "2025"
+        - "2024"
+        - "2023"
+        - "2022 (Nov–Dec)"
+    validations:
+      required: true
+  - type: input
+    id: target_months
+    attributes:
+      label: Target Month(s)
+      description: Specify zero-padded month folders (e.g., 11-12 or 01-03).
+      placeholder: "01-03"
+    validations:
+      required: true
+  - type: textarea
+    id: planned_events
+    attributes:
+      label: Proposed Event Scope & Primary Sources
+      description: List key milestones, proposed YYYY-MM-DD-<Entity>-<Title>.md filenames (<= 5 nouns), and primary URLs.
+      placeholder: "- 2025-01-20-DeepSeek-R1-Open-Weights-Release.md — https://..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: standards
+    attributes:
+      label: Compliance Confirmation
+      options:
+        - label: All proposed files follow YYYY/MM/YYYY-MM-DD-<Entity>-<Concise-Title>.md (ASCII only, <= 5 nouns).
+          required: true
+        - label: All prose is written in English and anchored to primary public URLs.
+          required: true

@@ -1,0 +1,41 @@
+name: Request a Fact or Citation Correction
+description: Report an inaccurate metric, wrong date, broken URL, or attribution issue in an existing record.
+title: "[Correction] <Event ID or File Path>: <Summary>"
+labels: ["fact-correction"]
+body:
+  - type: input
+    id: target_record
+    attributes:
+      label: Target File Path or Event ID
+      description: Provide the repository path and/or [YYYY-MM-XNN] identifier.
+      placeholder: "2026/01/2026-01-07-Tailwind-Labs-AI-Impact-75Pct-Layoffs.md (2026-01-C04)"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue_type
+    attributes:
+      label: Issue Type
+      options:
+        - "Metric or financial figure"
+        - "Date or timeline alignment"
+        - "Entity name or attribution"
+        - "Broken or superseded primary URL"
+        - "Filename or schema compliance"
+    validations:
+      required: true
+  - type: textarea
+    id: current_vs_expected
+    attributes:
+      label: Current Record vs. Corrected Fact
+      description: Quote the current statement and specify the exact correction in English.
+      placeholder: "Current: ... | Proposed correction: ..."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary Public Source Supporting the Correction
+      description: Direct https:// URL to the authoritative primary record.
+      placeholder: "https://..."
+    validations:
+      required: true

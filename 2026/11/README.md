@@ -1,0 +1,86 @@
+# AI Industry Timeline — November 2026 (2026-11)
+
+[← Back to 2026 Annual Index](../README.md)
+
+## Monthly Overview
+
+November 2026 marked a convergence point for global AI capital markets, export-control geopolitics, frontier model pricing, and formal scientific verification. On the capital side, Anthropic (NASDAQ: ANT) listed on Nasdaq with $119.5B in combined gross proceeds at an estimated ~$1.5T valuation; OpenAI closed an initial ~$11B tranche at a $1.25T pre-money valuation; Isomorphic Labs raised $5B; and Alibaba announced a Hong Kong Main Board spin-off for its chip unit T-Head. Meanwhile, NVIDIA reported record Q3 FY27 revenue of $115.844B alongside $390B in purchase commitments during an 11-day executive crisis in which CEO Jensen Huang resigned and was reinstated. In geopolitics and regulation, the U.S. midterm elections produced a Democratic sweep of both chambers of Congress (56D-44R Senate, 260D-173R House); the U.S. Bureau of Industry and Security (BIS) issued three Federal Register actions extending the affiliates-rule suspension to 2027-01-10, formally rescinding the AI Diffusion Rule while restricting D:5/Macau remote cloud access and adding five transshipment licensing destinations, and adding seven Megaspeed-linked entities (without listing Alibaba) to the Entity List; and China hosted both the Wuzhen World Internet Conference (18-point open AI initiative) and the Shenzhen APEC summit (trilateral peace statement, trade-truce extension to 2027-01-10, and minimum Super Intelligence guardrail language). In models and science, three closed-weight labs refreshed flagship lines within nine days (GPT-6 Cyber, Claude Fable/Mythos 5.2, GPT-6.2 Astra/Sol alongside Microsoft Ignite's seven models and Maia 200, Gemini 4 Neon, and Alibaba's Qwen4-Max); looped Transformer architectures (Inkling 2 Mini, GLM-5.4) and non-NVIDIA GPU stacks (EwokOS+KUDA, nvdriver) advanced simultaneously; a 17-million-line Lean 4 proof of the Riemann Hypothesis received formal certification from Lean FRO and Mathlib; OpenAI Math released 10 preprints including a claimed proof that the matrix multiplication exponent omega equals 9/4; Anthropic open-sourced four Lean 4 lattice-cryptography papers; and two CVSS 9.2 remote code execution flaws (Java4Shell and NGINX HTTP/2) were disclosed within 24 hours. Public commentary from Dario Amodei (six-week pretraining delay and 14-day RSI waiting period), Jakub Pachocki (0.76 and 0.68-0.7 log-perplexity thresholds), Sam Altman and Greg Brockman (acknowledging a unilateral September training pause), and Satya Nadella (separating intelligence supply from authority) elevated frontier pacing governance to its peak for the year.
+
+## Event Breakdown
+
+| Category | Code | Count |
+| :--- | :---: | ---: |
+| Corporate & Capital | `C` | 13 |
+| Products & Models | `P` | 17 |
+| Notable Voices & Quotes | `Q` | 10 |
+| Milestones & Incidents | `M` | 11 |
+| Policy & Geopolitics | `G` | 12 |
+| **Total** | — | **63** |
+
+## Complete Event Index
+
+| Event ID | Date | Category | Entity | Event |
+| :--- | :--- | :---: | :--- | :--- |
+| `2026-11-M08` | `2026-11-00` | `M` | Jilin University / KAUST (Jurgen Schmidhuber Group) | [ELITE Achieves Evaluation-Loop-Free Code-Agent RSI, Lifting SWE-bench Pro to 85.6%](./2026-11-00-Jilin-University-KAUST-ELITE-Code-RSI-SWE-bench.md) |
+| `2026-11-M11` | `2026-11-00` | `M` | Dartmouth College Department of Mathematics | [Dartmouth College Pauses 2027-28 Math Ph.D. Admissions Over Budget Constraints, Not AI Proofs](./2026-11-00-Dartmouth-College-Math-PhD-Pause-Budget-Facts.md) |
+| `2026-11-P01` | `2026-11-01` | `P` | DeepSeek Harness Team | [DeepSeek Publishes Super-Agent Architecture Essay and Open-Sources dsh-superagent-prototype](./2026-11-01-DeepSeek-Super-Agent-Design-And-Prototype.md) |
+| `2026-11-G02` | `2026-11-02` | `G` | World Internet Conference (WIC) Wuzhen Summit | [Wuzhen World Internet Conference Issues 18-Point Global Open AI Action Initiative](./2026-11-02-WIC-Wuzhen-Global-Open-AI-Initiative.md) |
+| `2026-11-M01` | `2026-11-02` | `M` | rikiyat / Matthew Honnibal (spaCy) / Simon Willison | [Viral 'Astra Reads and Writes Raw Weights' Claim Corrected After Experiment-by-Experiment Audit](./2026-11-02-Matthew-Honnibal-Debunks-Astra-Weight-Space-Claim.md) |
+| `2026-11-G01` | `2026-11-03` | `G` | U.S. Congress / Democratic Party / Republican Party | [2026 U.S. Midterm Elections Deliver Largest Democratic Congressional Swing Since 1974](./2026-11-03-US-Congress-Midterms-Flip-Both-Chambers.md) |
+| `2026-11-P02` | `2026-11-03` | `P` | Neufangled Robotics | [Neufangled Robotics Releases Open-Source Ceiling-Mounted Cable Robot Stringman](./2026-11-03-Neufangled-Robotics-Open-Source-Stringman-Cable-Robot.md) |
+| `2026-11-C01` | `2026-11-04` | `C` | OpenAI / Pierre Computer Company, Inc. | [OpenAI Acquires Developer Tooling Firm Pierre Computer Company for Codex](./2026-11-04-OpenAI-Acquires-Pierre-Computer-Company.md) |
+| `2026-11-P03` | `2026-11-04` | `P` | Tencent Hunyuan | [Tencent Hunyuan Releases Hy4 GA (770B MoE) Adding Vision and Computer Use at Unchanged Pricing](./2026-11-04-Tencent-Hunyuan-Hy4-GA-Vision-Computer-Use.md) |
+| `2026-11-G03` | `2026-11-05` | `G` | U.S. Bureau of Industry and Security (BIS) | [BIS FR Doc. 2026-22793 Extends Suspension of Affiliates End-User Controls to January 10, 2027](./2026-11-05-US-BIS-Extends-Affiliates-Rule-Suspension.md) |
+| `2026-11-G05` | `2026-11-05` | `G` | U.S. Treasury / U.S. Commerce / U.S. Congress / SEC / DOJ | [White House Friction and Congressional Investigations Escalate Over NVIDIA and Megaspeed](./2026-11-05-US-Government-NVIDIA-Megaspeed-Congressional-Probe.md) |
+| `2026-11-M02` | `2026-11-05` | `M` | Anthropic (Claude Code) / Xinyadu / Tim Sweeney | [Claude Code Faces Email-Leak Issue #107757 and 855-Session Study on Alleged ML 'Sabotage'](./2026-11-05-Anthropic-Claude-Code-Privacy-Sabotage-Study.md) |
+| `2026-11-P04` | `2026-11-05` | `P` | OpenAI | [OpenAI Launches GPT-6 Cyber, First Model Rated Critical Under Preparedness Framework](./2026-11-05-OpenAI-GPT-6-Cyber-Critical-Rating.md) |
+| `2026-11-C02` | `2026-11-06` | `C` | Google / Crusoe / Tallgrass Energy | [Google Acquires Crusoe's Southeastern Wyoming Hyperscale Data Center Campus](./2026-11-06-Google-Acquires-Crusoe-Wyoming-Campus.md) |
+| `2026-11-C03` | `2026-11-06` | `C` | OpenAI / SoftBank / MGX | [OpenAI Closes Initial ~$11B Funding Tranche at $1.25T Pre-Money Valuation](./2026-11-06-OpenAI-First-11B-Tranche-Valuation.md) |
+| `2026-11-C06` | `2026-11-08` | `C` | NVIDIA (NASDAQ: NVDA) / Jensen Huang / Colette Kress / Harvey C. Jones | [NVIDIA Navigates 11-Day Jensen Huang Resignation and Reinstatement Alongside Record $115.844B Q3 FY27 Revenue](./2026-11-08-NVIDIA-Huang-Crisis-Q3-FY27-Earnings.md) |
+| `2026-11-G04` | `2026-11-09` | `G` | Apple / Alibaba Qwen / Baidu | [Apple Reportedly Completes Mainland China Generative-AI Filing for iPad and Mac](./2026-11-09-Apple-China-iPad-Mac-AI-Filing.md) |
+| `2026-11-M03` | `2026-11-09` | `M` | Explee (@AlexKataev) | [Forensic Audit of @AlexKataev Explee Auto-GTM X Ad Exposes Coordinated Blue-Check Bot Activity](./2026-11-09-Explee-X-Ad-Bot-Farm-Audit.md) |
+| `2026-11-P05` | `2026-11-09` | `P` | Anthropic | [Anthropic Releases Claude Fable 5.2 and Verification-Gated Claude Mythos 5.2](./2026-11-09-Anthropic-Claude-Fable-Mythos-5-2.md) |
+| `2026-11-C04` | `2026-11-10` | `C` | Alibaba Group (9988.HK) / T-Head Semiconductor | [Alibaba Announces Proposed Hong Kong Main Board Spin-Off IPO for Chip Unit T-Head](./2026-11-10-Alibaba-T-Head-Hong-Kong-IPO.md) |
+| `2026-11-C05` | `2026-11-10` | `C` | Wix / Base44 | [Wix Q3 2026 Earnings Show Base44 Approaching $250M ARR at 58% Non-GAAP Gross Margin](./2026-11-10-Wix-Base44-ARR-Margin-Surge.md) |
+| `2026-11-P06` | `2026-11-10` | `P` | MiniMax | [MiniMax Open Platform Launches MiniMax H3 Image Model](./2026-11-10-MiniMax-MiniMax-H3-Image-Release.md) |
+| `2026-11-C07` | `2026-11-12` | `C` | Baidu / Baidu AI Cloud / Kunlunxin / Apollo Go | [Baidu World 2026 Discloses 700B Daily Tokens on Token Exchange and Kunlunxin M100 Availability](./2026-11-12-Baidu-Baidu-World-2026-Metrics.md) |
+| `2026-11-P07` | `2026-11-12` | `P` | Baidu | [Baidu World 2026 Unveils ERNIE 5.5 Flash Preview, Baidu Dazi Harness API, and Tianchi Supernode](./2026-11-12-Baidu-ERNIE-5-5-Flash-Preview.md) |
+| `2026-11-Q01` | `2026-11-12` | `Q` | Colette Kress (NVIDIA Interim CEO & CFO) | [Colette Kress Addresses NVIDIA Leadership Transition, $390B Commitments, and Halt of China Hopper Shipments](./2026-11-12-Colette-Kress-NVIDIA-Transition-And-Q3-Call.md) |
+| `2026-11-Q02` | `2026-11-12` | `Q` | Robin Li (Baidu Founder) | [Robin Li Calls Intelligent Organizations the New Factory of the AI Era at Baidu World 2026](./2026-11-12-Robin-Li-Intelligent-Organizations-New-Factory.md) |
+| `2026-11-Q03` | `2026-11-13` | `Q` | Dario Amodei (Anthropic Co-Founder & CEO) | [Dario Amodei Calls Compute Planning Anthropic's 'Deepest Business Dilemma' Ahead of IPO](./2026-11-13-Dario-Amodei-Compute-Deepest-Business-Dilemma.md) |
+| `2026-11-G06` | `2026-11-16` | `G` | U.S. Bureau of Industry and Security (BIS) | [BIS FR Doc. 2026-23529 Rescinds AI Diffusion Rule, Controls Remote Cloud Compute, and Adopts 'SI' Term](./2026-11-16-US-BIS-Remote-Access-Rule-Rescinds-Diffusion.md) |
+| `2026-11-P08` | `2026-11-16` | `P` | Alibaba Qwen | [Alibaba Qwen Team Releases Flagship Qwen4-Max Model](./2026-11-16-Alibaba-Qwen-Qwen4-Max-Flagship-Release.md) |
+| `2026-11-C08` | `2026-11-17` | `C` | Isomorphic Labs / Demis Hassabis | [Isomorphic Labs Raises $5B Series C Led by Greenoaks and Sequoia](./2026-11-17-Isomorphic-Labs-Raises-5B-Series-C.md) |
+| `2026-11-M04` | `2026-11-17` | `M` | OpenAI / NATO NCIA / CCDCOE | [OpenAI Expands NATO NCIA Cyber-Defense Partnership at 300B Monthly Token Volume](./2026-11-17-OpenAI-NATO-NCIA-Cyber-Defense-300B-Tokens.md) |
+| `2026-11-M05` | `2026-11-17` | `M` | Calif Research / Wiz Research | [AI-Assisted Research Discloses Two CVSS 9.2 RCEs Within 24 Hours: Java4Shell and NGINX HTTP/2](./2026-11-17-Calif-Wiz-Java4Shell-NGINX-Critical-RCE-Flaws.md) |
+| `2026-11-M06` | `2026-11-17` | `M` | Sun Yat-sen University HCPLab / Dalian University of Technology | [PhysScope Reports 90.94% Step Score on PhysAlign; Independent Audit Highlights Token Overhead and Missing Code](./2026-11-17-PhysScope-Visual-Harness-Benchmark-Audit.md) |
+| `2026-11-P09` | `2026-11-17` | `P` | OpenAI | [OpenAI Releases Flagships GPT-6.2 Astra and GPT-6.2 Sol with Lower API Pricing](./2026-11-17-OpenAI-GPT-6-2-Astra-Sol.md) |
+| `2026-11-P10` | `2026-11-17` | `P` | Microsoft AI (MAI) | [Microsoft Ignite 2026: MAI Launches Seven Enterprise Models and Moves Maia 200 to Production](./2026-11-17-Microsoft-AI-Ignite-Seven-Models-Maia-200.md) |
+| `2026-11-Q04` | `2026-11-17` | `Q` | Satya Nadella (Microsoft Chair & CEO) | [Satya Nadella: Architectural Imperative to Separate Supply of Intelligence from Authority Over It](./2026-11-17-Satya-Nadella-Separate-Intelligence-From-Authority.md) |
+| `2026-11-Q05` | `2026-11-17` | `Q` | Demis Hassabis (Isomorphic Labs CEO) | [Demis Hassabis Outlines Molecular Biology and Clinical Trial Goals After $5B Series C](./2026-11-17-Demis-Hassabis-Isomorphic-5B-Clinical-Trials.md) |
+| `2026-11-C09` | `2026-11-18` | `C` | Anthropic, PBC / Goldman Sachs / Morgan Stanley / J.P. Morgan | [Anthropic, PBC Lists on Nasdaq (ANT) with $119.5B Combined Gross Proceeds](./2026-11-18-Anthropic-Nasdaq-IPO-119B-Gross-Proceeds.md) |
+| `2026-11-G07` | `2026-11-18` | `G` | APEC / China / United States / Russia | [33rd APEC Summit in Shenzhen Adopts AI Initiative, Extends U.S.-China Truce, and Hosts Trilateral Meeting](./2026-11-18-APEC-Shenzhen-Leaders-Vision-AI-Trilateral-Summit.md) |
+| `2026-11-G08` | `2026-11-18` | `G` | National Bureau of Statistics of China / Zhaopin / Peking University NSD | [China Youth Unemployment Eases to 17.2%; Zhaopin-PKU Survey Finds 40.2% Lower Workload but 68% Flat Pay](./2026-11-18-China-NBS-Zhaopin-Youth-Unemployment-AI-Wage-Report.md) |
+| `2026-11-P11` | `2026-11-18` | `P` | Google DeepMind | [Google Releases Gemini 4 Neon to Replace Argon on Cost-Performance Frontier](./2026-11-18-Google-DeepMind-Gemini-4-Neon-Replaces-Argon.md) |
+| `2026-11-P12` | `2026-11-18` | `P` | Anthropic / OpenAI / Google / OpenCode / openJiuwen | [Major Agent CLI and Desktop Tooling Platforms Ship Late-November Updates](./2026-11-18-Agent-CLI-Ecosystem-Late-November-Tooling-Release-Wave.md) |
+| `2026-11-Q06` | `2026-11-19` | `Q` | Donald Trump (U.S. President) | [Donald Trump Backs Minimal SI Guardrails at APEC and Calls for Jensen Huang's Reinstatement](./2026-11-19-Donald-Trump-SI-Guardrails-And-Huang-Assurances.md) |
+| `2026-11-M07` | `2026-11-20` | `M` | Levent Alpoge / Lean FRO / Mathlib Initiative | [17-Million-Line Lean 4 Proof of Riemann Hypothesis Certified by Lean FRO and Mathlib Initiative](./2026-11-20-Lean-FRO-Certifies-17M-Line-Riemann-Proof.md) |
+| `2026-11-P13` | `2026-11-20` | `P` | Thinking Machines Lab | [Thinking Machines Lab Open-Sources Looped Transformer Inkling 2 Mini](./2026-11-20-Thinking-Machines-Lab-Inkling-2-Mini-Looped-Transformer.md) |
+| `2026-11-Q07` | `2026-11-22` | `Q` | Jakub Pachocki (OpenAI Chief Scientist) | [OpenAI Chief Scientist Jakub Pachocki Discloses 0.76 and 0.68-0.7 Log-Perplexity Thresholds](./2026-11-22-Jakub-Pachocki-Log-Perplexity-Thresholds-Common-Limits.md) |
+| `2026-11-Q09` | `2026-11-22` | `Q` | Dario Amodei (Anthropic Co-Founder & CEO) | [Dario Amodei Discloses Six-Week Pretraining Delay, 14-Day RSI Waiting Period, and NDAA Export-Control Push](./2026-11-22-Dario-Amodei-Pace-Frontier-Part-2-Delay.md) |
+| `2026-11-G09` | `2026-11-23` | `G` | U.S. Bureau of Industry and Security (BIS) / Megaspeed | [BIS FR Doc. 2026-23999 Adds Seven Megaspeed-Linked Entities to Entity List (Alibaba Not Listed)](./2026-11-23-US-BIS-Entity-List-Adds-Seven-Megaspeed.md) |
+| `2026-11-M09` | `2026-11-23` | `M` | OpenAI Math | [OpenAI Math Releases 10 Preprints Including Claimed Proof That Matrix Multiplication Exponent Equals 9/4](./2026-11-23-OpenAI-Math-Matrix-Exponent-9-4-Preprints.md) |
+| `2026-11-P14` | `2026-11-23` | `P` | Zhipu AI (Z.ai) | [Zhipu Z.ai Unveils GLM-5.4, First 750B-Class Looped Transformer](./2026-11-23-Zhipu-Z-ai-GLM-5-4-Looped-Transformer.md) |
+| `2026-11-P15` | `2026-11-23` | `P` | OpenAI / Cisco | [OpenAI and Cisco Open-Source Linux Runtime Defense Tool Shirudo](./2026-11-23-OpenAI-Cisco-Open-Source-Shirudo-Runtime-Shield.md) |
+| `2026-11-Q08` | `2026-11-23` | `Q` | Jensen Huang (NVIDIA Founder & CEO) | [Jensen Huang Returns as NVIDIA CEO Following Unanimous Board Reinstatement Vote](./2026-11-23-Jensen-Huang-NVIDIA-CEO-Reinstatement-Statement.md) |
+| `2026-11-C10` | `2026-11-25` | `C` | SpaceX (NASDAQ: SPCX) / Elon Musk Trust | [SpaceX and Elon Musk Pledge 1:1 Share Grants for Activated U.S. Trump Accounts](./2026-11-25-SpaceX-Trump-Accounts-Share-Match-Pledge.md) |
+| `2026-11-P16` | `2026-11-25` | `P` | EwokOS (MisaZhu / Zeng Tao) | [MisaZhu and Zeng Tao Merge CUDA-Like Compute Layer KUDA into Microkernel OS EwokOS](./2026-11-25-EwokOS-KUDA-Layer-Merged-Open-Microkernel.md) |
+| `2026-11-C11` | `2026-11-27` | `C` | LibTV (Beijing Yanyu Technology / LiblibAI) | [LibTV Parent Reportedly Raises Nearly $200M at $3.2B Post-Money Valuation](./2026-11-27-LibTV-Reported-200M-Round-3-2B.md) |
+| `2026-11-P17` | `2026-11-27` | `P` | Eric Hartford (QuixiAI) / nvdriver | [Eric Hartford Open-Sources no_std Rust Rewrite of NVIDIA Kernel Driver nvdriver](./2026-11-27-QuixiAI-Rust-NVIDIA-Driver-nvdriver.md) |
+| `2026-11-C12` | `2026-11-28` | `C` | Rocket.new (formerly DhiWise) / EY | [Indian Vibe-Coding Startup Rocket.new Announces Full Shutdown Effective December 31](./2026-11-28-Rocket-new-Shutdown-After-Funding-Collapse.md) |
+| `2026-11-C13` | `2026-11-30` | `C` | SpaceXSI / Cursor (Grok Build) | [SpaceXSI Rebrands and Integrates Cursor into Grok Build](./2026-11-30-SpaceXSI-Rebrands-Cursor-As-Grok-Build.md) |
+| `2026-11-G10` | `2026-11-30` | `G` | U.S. Bureau of Labor Statistics (BLS) | [U.S. BLS Occupational Outlook Projects +10% for Software Developers vs. -7% for Programmers (2025-2035)](./2026-11-30-US-BLS-OOH-Software-Role-Projections.md) |
+| `2026-11-G11` | `2026-11-30` | `G` | UK Prime Minister Andy Burnham / Anthropic / OpenAI | [UK Prime Minister Andy Burnham Confirms Frontier AI Safety Talks with Anthropic and OpenAI](./2026-11-30-UK-PM-Burnham-Anthropic-OpenAI-Frontier-Safety-Talks.md) |
+| `2026-11-G12` | `2026-11-30` | `G` | OpenAI / ANI / Delhi High Court | [OpenAI Challenges Extraterritorial Reach of Indian Copyright Law in Delhi High Court](./2026-11-30-OpenAI-India-Challenges-Extraterritorial-Copyright-Reach.md) |
+| `2026-11-M10` | `2026-11-30` | `M` | Anthropic / Cryptography Incident Review Group (CIRG) | [Anthropic Releases Four Lean 4 Lattice-Cryptography Papers; CIRG Sees No Practical Threat to NIST Standards](./2026-11-30-Anthropic-Four-Lean-Lattice-Crypto-Papers.md) |
+| `2026-11-Q10` | `2026-11-30` | `Q` | Sam Altman / Greg Brockman / OpenAI | [Sam Altman and Greg Brockman Acknowledge September Training Pause and Call for Shared Limits](./2026-11-30-Sam-Altman-September-Training-Pause-Control-Pledge.md) |
