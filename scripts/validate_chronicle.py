@@ -959,6 +959,7 @@ def build_llms_txt(root: Path, records: list[EventRecord]) -> str:
         "- [Agent Guide](AGENTS.md): Machine-readable contract, search workflows, and category schema",
         "- [Contribution Guide](CONTRIBUTING.md): Submission, fact-correction, and historical backfill rules",
         "- [Structured Event Index](data/index.json): Machine-readable JSON index of all verified events and Release PDFs",
+        "- [Static Portal Builder](scripts/build_site.py): Builds the GitHub Pages static search portal (sitemap.xml, robots.txt, Schema.org Dataset JSON-LD); `.github/workflows/pages.yml` auto-deploys once the repository is public",
         "- [Citation Metadata](CITATION.cff): CFF 1.2.0 citation metadata",
         "- [Content License](LICENSE): Creative Commons Attribution 4.0 International (CC BY 4.0)",
         "- [Code License](LICENSE-CODE): MIT License for validation scripts and workflows",

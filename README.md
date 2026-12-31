@@ -99,6 +99,15 @@ print(f"Total: {index['total_events']} events | Filtered hits: {len(hits)} | Lat
 
 For AI agent conventions, schema fields, and search patterns, see [`AGENTS.md`](AGENTS.md) and [`llms.txt`](llms.txt).
 
+Build the static search portal locally (plain Python standard library, output stays out of Git):
+
+```bash
+python3 scripts/build_site.py --out site --check
+python3 -m http.server -d site 8000
+```
+
+`site/` is gitignored and generated on demand. The portal (`https://tsaijamey.github.io/ai-industry-timeline/`) includes full-text search, monthly archives, one HTML page per event, `sitemap.xml`, `robots.txt`, and Schema.org `Dataset` JSON-LD; `.github/workflows/pages.yml` verifies the build on every push and auto-deploys to GitHub Pages upon public release.
+
 ---
 
 ## Archive Coverage & Directory Status
@@ -152,6 +161,10 @@ ai-industry-timeline/
 ├── data/index.json                                        # Structured JSON index of all events & Release PDFs
 ├── assets/previews/                                       # High-resolution English PNG previews of annual PDFs
 ├── scripts/validate_chronicle.py                          # Automated validation gates & index builder
+├── scripts/build_site.py                                  # Static search portal builder (GitHub Pages)
+├── scripts/site_assets/                                   # Portal stylesheet & client-side search script
+├── webmaster-verify/                                      # Optional search-engine verification files copied to site root
+├── .github/workflows/pages.yml                            # Builds the portal on push; deploys once public
 ├── 2027/                                                  # Live rolling archive (Jan 2027 onward)
 │   ├── README.md                                          # 2027 rolling index & monthly navigation
 │   └── 01/README.md                                       # January 2027 monthly intake

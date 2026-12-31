@@ -22,6 +22,10 @@ ai-industry-timeline/
 ├── data/index.json                                    # Machine-readable JSON index of all verified events
 ├── assets/previews/                                   # High-resolution English PNG previews of annual PDFs
 ├── scripts/validate_chronicle.py                      # Automated validation gates & index builder
+├── scripts/build_site.py                              # Static search portal builder (GitHub Pages, stdlib only)
+├── scripts/site_assets/                               # Portal stylesheet and client-side search script
+├── webmaster-verify/                                  # Optional .html/.txt search-engine verification files
+├── .github/workflows/pages.yml                        # Builds site/ on push; deploys when repository is public
 ├── 2027/                                              # Active rolling archive (January 2027 onward)
 │   ├── README.md                                      # Rolling annual index
 │   └── 01/                                            # Monthly folder with README.md + event files
