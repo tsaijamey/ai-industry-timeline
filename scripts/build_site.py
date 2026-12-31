@@ -2,8 +2,8 @@
 """
 Static search portal builder for ai-industry-timeline.
 
-Compiles data/index.json, the event Markdown files, and assets/previews/ into a
-self-contained static site (homepage search portal, annual/monthly archive
+Compiles data/index.json, the event Markdown files, assets/previews/, and the
+default social preview image into a self-contained static site (homepage search portal, annual/monthly archive
 pages, one HTML page per event, sitemap.xml, robots.txt, Schema.org JSON-LD,
 and machine-readable mirrors). Standard library only.
 
@@ -29,6 +29,14 @@ REPO_URL = f"https://github.com/{REPO_SLUG}"
 DEFAULT_BASE_URL = "https://tsaijamey.github.io/ai-industry-timeline/"
 LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 SITE_NAME = "AI Industry Timeline"
+SOCIAL_IMAGE_REL = "assets/social-preview.png"
+SOCIAL_IMAGE_TYPE = "image/png"
+SOCIAL_IMAGE_WIDTH = 1280
+SOCIAL_IMAGE_HEIGHT = 640
+SOCIAL_IMAGE_ALT = (
+    "AI Industry Timeline — 769 verified 2026 events, 154-page annual report, "
+    "JSON, Markdown, llms.txt, CC BY 4.0"
+)
 
 MONTH_NAMES: dict[str, str] = {
     "01": "January",
@@ -484,6 +492,7 @@ def render_page(
 ) -> str:
     root = relative_root(page_rel)
     class_attr = f' class="{esc(body_class)}"' if body_class else ""
+    social_image_url = base_url + SOCIAL_IMAGE_REL
     return "\n".join(
         [
             "<!DOCTYPE html>",
@@ -499,7 +508,16 @@ def render_page(
             f'<meta property="og:title" content="{esc(title)}">',
             f'<meta property="og:description" content="{esc(description)}">',
             f'<meta property="og:url" content="{esc(canonical)}">',
-            '<meta name="twitter:card" content="summary">',
+            f'<meta property="og:image" content="{esc(social_image_url)}">',
+            f'<meta property="og:image:type" content="{esc(SOCIAL_IMAGE_TYPE)}">',
+            f'<meta property="og:image:width" content="{SOCIAL_IMAGE_WIDTH}">',
+            f'<meta property="og:image:height" content="{SOCIAL_IMAGE_HEIGHT}">',
+            f'<meta property="og:image:alt" content="{esc(SOCIAL_IMAGE_ALT)}">',
+            '<meta name="twitter:card" content="summary_large_image">',
+            f'<meta name="twitter:title" content="{esc(title)}">',
+            f'<meta name="twitter:description" content="{esc(description)}">',
+            f'<meta name="twitter:image" content="{esc(social_image_url)}">',
+            f'<meta name="twitter:image:alt" content="{esc(SOCIAL_IMAGE_ALT)}">',
             '<meta name="license" content="CC BY 4.0">',
             f'<link rel="stylesheet" href="{root}assets/site.css">',
             extra_head,
@@ -540,6 +558,7 @@ def dataset_jsonld(
             "Licensed CC BY 4.0."
         ),
         "url": base_url,
+        "image": base_url + SOCIAL_IMAGE_REL,
         "license": LICENSE_URL,
         "creator": {
             "@type": "Organization",
@@ -607,6 +626,7 @@ def event_jsonld(ev: EventView, canonical: str, base_url: str) -> dict[str, obje
         "datePublished": ev.schema_date,
         "dateModified": ev.schema_date,
         "url": canonical,
+        "image": base_url + SOCIAL_IMAGE_REL,
         "mainEntityOfPage": {"@type": "WebPage", "@id": canonical},
         "articleSection": f"{CATEGORY_LABELS.get(ev.category, ev.category)} ({ev.category})",
         "keywords": ev.entities,
@@ -641,6 +661,7 @@ def collection_jsonld(
         "name": name,
         "description": description,
         "url": canonical,
+        "image": base_url + SOCIAL_IMAGE_REL,
         "inLanguage": "en",
         "isPartOf": {"@type": "WebSite", "name": SITE_NAME, "url": base_url},
         "mainEntity": {
@@ -1434,6 +1455,13 @@ def build_site(root: Path, out: Path, base_url: str) -> dict[str, object]:
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
 
+    social_source = root / SOCIAL_IMAGE_REL
+    if not social_source.is_file():
+        raise SystemExit(f"Missing social preview image: {social_source}")
+    social_target = out / SOCIAL_IMAGE_REL
+    social_target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(social_source, social_target)
+
     preview_dir = root / "assets" / "previews"
     if preview_dir.is_dir():
         target_dir = out / "assets" / "previews"
@@ -1607,6 +1635,32 @@ def check_site(build: dict[str, object]) -> list[str]:
         if source.is_file() and copy.is_file() and copy.read_bytes() != source.read_bytes():
             errors.append(f"Mirror file out of sync with repository: {rel}")
 
+    # Social preview image must exist in the build and be byte-identical to source
+    social_source = root / SOCIAL_IMAGE_REL
+    social_out = out / SOCIAL_IMAGE_REL
+    if not social_out.is_file():
+        errors.append(f"Missing generated social preview image: {SOCIAL_IMAGE_REL}")
+    elif not social_source.is_file():
+        errors.append(f"Missing repository social preview image: {SOCIAL_IMAGE_REL}")
+    elif social_out.read_bytes() != social_source.read_bytes():
+        errors.append(
+            "Generated social preview image is not byte-identical to repository source"
+        )
+
+    social_url = base_url + SOCIAL_IMAGE_REL
+    required_social_meta = (
+        f'<meta property="og:image" content="{esc(social_url)}">',
+        f'<meta property="og:image:type" content="{esc(SOCIAL_IMAGE_TYPE)}">',
+        f'<meta property="og:image:width" content="{SOCIAL_IMAGE_WIDTH}">',
+        f'<meta property="og:image:height" content="{SOCIAL_IMAGE_HEIGHT}">',
+        f'<meta property="og:image:alt" content="{esc(SOCIAL_IMAGE_ALT)}">',
+        '<meta name="twitter:card" content="summary_large_image">',
+        '<meta name="twitter:title"',
+        '<meta name="twitter:description"',
+        f'<meta name="twitter:image" content="{esc(social_url)}">',
+        f'<meta name="twitter:image:alt" content="{esc(SOCIAL_IMAGE_ALT)}">',
+    )
+
     # Per-page checks: metadata, JSON-LD, internal links
     dataset_checked = 0
     article_checked = 0
@@ -1622,6 +1676,9 @@ def check_site(build: dict[str, object]) -> list[str]:
         for og in ("og:title", "og:description", "og:type", "og:url"):
             if f'property="{og}"' not in content:
                 errors.append(f"{rel}: missing {og}")
+        for meta_tag in required_social_meta:
+            if meta_tag not in content:
+                errors.append(f"{rel}: missing social metadata tag {meta_tag}")
 
         blocks = JSONLD_RE.findall(content)
         if not blocks:
@@ -1653,9 +1710,14 @@ def check_site(build: dict[str, object]) -> list[str]:
                     "temporalCoverage",
                     "keywords",
                     "distribution",
+                    "image",
                 ):
                     if key not in ds or not ds[key]:
                         errors.append(f"index.html Dataset JSON-LD missing '{key}'")
+                if ds.get("image") != social_url:
+                    errors.append(
+                        f"index.html Dataset JSON-LD image is not {social_url}"
+                    )
                 dist = ds.get("distribution")
                 if isinstance(dist, list):
                     urls = {str(item.get("contentUrl", "")) for item in dist if isinstance(item, dict)}
@@ -1677,13 +1739,22 @@ def check_site(build: dict[str, object]) -> list[str]:
                 errors.append(f"{rel}: missing Article JSON-LD")
             else:
                 art = articles[0]
-                for key in ("headline", "datePublished", "url"):
+                for key in ("headline", "datePublished", "url", "image"):
                     if not art.get(key):
                         errors.append(f"{rel}: Article JSON-LD missing '{key}'")
+                if art.get("image") != social_url:
+                    errors.append(
+                        f"{rel}: Article JSON-LD image is not {social_url}"
+                    )
                 article_checked += 1
         else:
-            if not any(o.get("@type") in ("CollectionPage", "WebPage") for o in parsed):
+            collections = [o for o in parsed if o.get("@type") in ("CollectionPage", "WebPage")]
+            if not collections:
                 errors.append(f"{rel}: missing CollectionPage/WebPage JSON-LD")
+            elif collections[0].get("image") != social_url:
+                errors.append(
+                    f"{rel}: CollectionPage JSON-LD image is not {social_url}"
+                )
 
         # Internal link check
         page_dir = html_path.parent
